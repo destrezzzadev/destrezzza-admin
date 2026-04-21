@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Geist';
+  src: url('/fonts/Geist-VariableFont_wght.ttf') format('truetype');
+  font-display: swap;
+}
+
+
+body {
+  background: var(--background);
+  color: white;
+  font-family: 'Inter';
+}
+button{
+  cursor: pointer;
+}
+.premadeBorder{
+  border: 1px solid black;
+}
+@supports not (backdrop-filter: blur(10px)) {
+  .backdrop-fallback {
+    background: rgba(0, 0, 0, 0.6);
+  }
+}
+
+.popup {
+  transition: transform 0.2s ease-in-out;
+  transform: scale(1);
+}
+
+.popup:hover {
+  transform: scale(1.01);
+}
+
+.inter {
+  font-family: "Inter", sans-serif;
+}
+
+
+.inter_light {
+  font-family: "Inter", sans-serif;
+  font-weight: 100;
+}
